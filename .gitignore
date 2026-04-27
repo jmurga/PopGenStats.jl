@@ -1,0 +1,12 @@
+data/*
+*md
+!README.md
+
+test/*py
+test/*.nbi
+test/*.nbc
+
+.CondaPkg/
+
+.claude
+CLAUDE.md
